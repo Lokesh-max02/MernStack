@@ -25,6 +25,7 @@ export const getDatas=async (req,res) => {
         const {email,password}=req.body
         if(!email ||!password){
             res.status(500).json({msg:"please Fill the Form"})
+           
             return
         }
         const getDatas=await modelss.findOne({email})
