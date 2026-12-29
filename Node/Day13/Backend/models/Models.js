@@ -11,8 +11,8 @@ import mongoose from "mongoose";
      certi_company:String,
     certi_title:String,
     certi_startDate:Date,
-    certi_endDate:Date
-    
+    certi_endDate:Date,
+    profile:String
   },{
     timestamps:true
   })
